@@ -1,0 +1,108 @@
+@font-face {
+	font-family: minecraft_title;
+	src: url("fonts/minecraft_title.ttf");
+}
+
+h1 {
+	font-family: minecraft_title;
+	color: #9664FF;
+	font-size: 100px;
+	text-align: center;
+	margin: 10px;
+
+	text-shadow:
+	-5px -5px 10px black,
+	5px -5px 10px black,
+	-5px 5px 10px black,
+	5px 5px 10px black;
+}
+
+
+
+@font-face {
+	font-family: minecraft_default;
+	src: url("fonts/minecraft_default.ttf");
+}
+
+h2 {
+	font-family: minecraft_default;
+	color: #FFFFFF;
+	text-align: center;
+	font-size:30px;
+
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 0;
+	margin-bottom: 0;
+
+	text-shadow:
+	-3px -3px 0 black,
+	3px -3px 0 black,
+	-3px 3px 0 black,
+	3px 3px 0 black;
+}
+
+p {
+	font-family: minecraft_default;
+	color: #FFFFFF;
+	text-align: center;
+	margin: 5px;
+	font-size: 20px;
+
+	text-shadow:
+	-2px -2px 0 black,
+	2px -2px 0 black,
+	-2px 2px 0 black,
+	2px 2px 0 black;
+}
+
+body {
+	background: linear-gradient(to top, #6400C8, #320064);
+	min-height: 100vh;
+}
+
+img {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	image-rendering: pixelated;
+	
+}
+
+.button {
+	background: #240048;
+	color: white;
+
+	min-width: 250px;
+	padding: 10px 20px;
+
+	border-radius: 10px;
+	display: inline-block;
+	font-family: minecraft_default;
+	font-size: 20px;
+
+	margin-bottom: 5px;
+	margin-left: 2px;
+	margin-right: 2px;
+}
+
+.button:active {
+	background: #160032;
+	transform: scale(0.90)
+}
+
+.buttons {
+	text-align: center;
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+.list {
+	width: 500px;
+	margin: 0 auto;
+	text-align: left;
+	background: #000000;
+	border-radius: 10px;
+	margin-top: 10px;
+	padding: 10px;
+}
